@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<StackPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+           fx:controller="gui.fx.LoginController" styleClass="login-root">
+    <HBox StackPane.alignment="CENTER" styleClass="login-shell">
+        <VBox HBox.hgrow="ALWAYS" styleClass="login-brand">
+            <Region VBox.vgrow="ALWAYS"/>
+            <Label text="CYBER SECURITY" styleClass="brand-kicker"/>
+            <Label text="Operations Center" styleClass="brand-title"/>
+            <Label text="Monitor, investigate, and respond to network threats from one secure workspace."
+                   styleClass="brand-copy" wrapText="true"/>
+            <Region VBox.vgrow="ALWAYS"/>
+            <HBox styleClass="brand-status" alignment="CENTER_LEFT">
+                <Circle radius="5" styleClass="status-dot"/>
+                <Label text="Security platform ready"/>
+            </HBox>
+        </VBox>
+
+        <VBox styleClass="login-form-panel" alignment="CENTER">
+            <VBox styleClass="login-card" spacing="18" maxWidth="390">
+                <VBox spacing="6">
+                    <Label text="Welcome back" styleClass="login-title"/>
+                    <Label text="Sign in to your operations workspace" styleClass="muted-copy"/>
+                </VBox>
+                <VBox spacing="8">
+                    <Label text="Username" styleClass="field-label"/>
+                    <TextField fx:id="usernameField" promptText="Enter username"/>
+                </VBox>
+                <VBox spacing="8">
+                    <Label text="Password" styleClass="field-label"/>
+                    <PasswordField fx:id="passwordField" promptText="Enter password"/>
+                </VBox>
+                <Label fx:id="errorLabel" styleClass="error-label" wrapText="true"/>
+                <Button fx:id="loginButton" text="Sign in" onAction="#onLogin" styleClass="primary-button" maxWidth="Infinity"/>
+            </VBox>
+        </VBox>
+    </HBox>
+</StackPane>

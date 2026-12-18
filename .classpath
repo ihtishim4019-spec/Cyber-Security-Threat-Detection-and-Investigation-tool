@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+    <classpathentry kind="src" path="src"/>
+    <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-17"/>
+    <classpathentry kind="lib" path="lib/mysql-connector-j-26.7.0.jar"/>
+    <classpathentry kind="lib" path="lib/javafx/javafx.base.jar"/>
+    <classpathentry kind="lib" path="lib/javafx/javafx.controls.jar"/>
+    <classpathentry kind="lib" path="lib/javafx/javafx.fxml.jar"/>
+    <classpathentry kind="lib" path="lib/javafx/javafx.graphics.jar"/>
+    <classpathentry kind="output" path="out"/>
+</classpath>

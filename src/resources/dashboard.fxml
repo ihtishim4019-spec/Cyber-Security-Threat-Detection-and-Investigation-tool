@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="gui.fx.DashboardController" styleClass="app-root">
+    <left>
+        <VBox fx:id="sidebar" styleClass="sidebar" prefWidth="232" spacing="6">
+            <HBox styleClass="brand-row" alignment="CENTER_LEFT" spacing="10">
+                <StackPane styleClass="brand-mark"><Label text="C"/></StackPane>
+                <VBox>
+                    <Label text="Cyber Defense" styleClass="brand-name"/>
+                    <Label text="Operations Console" styleClass="brand-subtitle"/>
+                </VBox>
+            </HBox>
+
+            <Label text="WORKSPACE" styleClass="nav-section"/>
+            <Button text="Overview" onAction="#showOverview" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="Alert Center" onAction="#showAlerts" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="Investigations" onAction="#showInvestigations" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="Network" onAction="#showNetwork" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="Reports and Rules" onAction="#showReports" styleClass="nav-button" maxWidth="Infinity"/>
+            <Region VBox.vgrow="ALWAYS"/>
+            <Button fx:id="usersButton" text="User Management" onAction="#showUsers" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="About" onAction="#showAbout" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="Sign out" onAction="#logout" styleClass="nav-button,nav-signout" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+    <center>
+        <BorderPane styleClass="main-area">
+            <top>
+                <HBox styleClass="topbar" alignment="CENTER_LEFT" spacing="12">
+                    <VBox HBox.hgrow="ALWAYS" spacing="2">
+                        <Label fx:id="pageTitle" text="Security Overview" styleClass="page-title"/>
+                        <Label fx:id="pageSubtitle" text="Monitor operational activity and threat status" styleClass="page-subtitle"/>
+                    </VBox>
+                    <Button fx:id="simulationButton" text="Run simulation" onAction="#runSimulation" styleClass="secondary-button"/>
+                    <Button fx:id="demoButton" text="Run demo scenario" onAction="#runDemoScenario" styleClass="secondary-button"/>
+                    <Button fx:id="saveButton" text="Save" onAction="#saveDatabase" styleClass="secondary-button"/>
+                    <Button fx:id="loadButton" text="Load" onAction="#loadDatabase" styleClass="secondary-button"/>
+                    <VBox alignment="CENTER_RIGHT" styleClass="profile-block">
+                        <Label fx:id="userNameLabel" text="admin" styleClass="profile-name"/>
+                        <Label fx:id="roleLabel" text="ADMIN" styleClass="profile-role"/>
+                    </VBox>
+                </HBox>
+            </top>
+            <center>
+                <ScrollPane fitToWidth="true" fitToHeight="false" styleClass="content-scroll">
+                    <StackPane fx:id="contentHost" styleClass="content-host"/>
+                </ScrollPane>
+            </center>
+        </BorderPane>
+    </center>
+</BorderPane>
